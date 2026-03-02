@@ -42,7 +42,7 @@ public class MathController {
 	
     @GetMapping("/add")
     public int getAdd(@RequestParam int val1, @RequestParam int val2) {
-//    	log.info("Hello");
+
         log.info("MathController.getAdd() called with val1 = {} and val2 = {}", val1, val2);
         AddService addService = new AddServiceImpl();
         log.info("MathController.getAdd() calling addService.add() with val1 = {} and val2 = {}", val1, val2);
